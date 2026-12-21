@@ -1,8 +1,8 @@
 # Written by the release workflow of 0x1oceanlabs/banda
 # (scripts/cask.mjs): a change here is lost at the next release.
 cask "banda-dev" do
-  version "0.5246.0"
-  sha256 "c80f5b88bf046a7bf41896aced11f2c18b322e31f705807fee1184c80857bd71"
+  version "0.5247.0"
+  sha256 "63fd5bec1945d03ed574200a37cee70926c3a0812eb99fa31e8886371b40292b"
 
   url "https://github.com/0x1oceanlabs/banda/releases/download/v#{version}/banda-dev-#{version}-arm64.zip"
   name "Banda Dev"
